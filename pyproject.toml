@@ -1,0 +1,17 @@
+[project]
+name = "crew-ai-tutorial"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "agentops>=0.4.21",
+    "crewai[tools]>=1.15.52",
+    "pydantic>=2.12.5",
+    "python-dotenv",
+    "scrapegraph-py>=2.3.1",
+    "tavily-python>=0.8.5",
+]
+
+[tool.uv.sources]
+agentops = { git = "https://github.com/AgentOps-AI/agentops.git", rev = "f0f18c1d96fcf8874124c064be3c24f630a14df5" }
